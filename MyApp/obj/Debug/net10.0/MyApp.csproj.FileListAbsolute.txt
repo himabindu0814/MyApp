@@ -1,0 +1,11 @@
+D:\JenkinsPractice\MyApp\bin\Debug\net10.0\MyApp.deps.json
+D:\JenkinsPractice\MyApp\bin\Debug\net10.0\MyApp.dll
+D:\JenkinsPractice\MyApp\bin\Debug\net10.0\MyApp.pdb
+D:\JenkinsPractice\MyApp\obj\Debug\net10.0\MyApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\JenkinsPractice\MyApp\obj\Debug\net10.0\MyApp.AssemblyInfoInputs.cache
+D:\JenkinsPractice\MyApp\obj\Debug\net10.0\MyApp.AssemblyInfo.cs
+D:\JenkinsPractice\MyApp\obj\Debug\net10.0\MyApp.csproj.CoreCompileInputs.cache
+D:\JenkinsPractice\MyApp\obj\Debug\net10.0\MyApp.dll
+D:\JenkinsPractice\MyApp\obj\Debug\net10.0\refint\MyApp.dll
+D:\JenkinsPractice\MyApp\obj\Debug\net10.0\MyApp.pdb
+D:\JenkinsPractice\MyApp\obj\Debug\net10.0\ref\MyApp.dll
